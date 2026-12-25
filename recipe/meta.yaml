@@ -3,7 +3,7 @@
 
 package:
   name: r-latticeextra
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: be69d8014bf722fab00d1afc7a8b515fdba65b25c7700ef44d76f092c5b6e66e
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
